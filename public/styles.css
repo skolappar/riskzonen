@@ -40,7 +40,7 @@ body{background:var(--papper);color:var(--text);font-family:"Trebuchet MS",Verda
 h1{font-size:clamp(30px,5vw,46px);margin:0 0 8px;color:var(--mork);}
 h2{font-size:clamp(24px,4vw,36px);margin:0 0 8px;color:var(--mork);}
 .underrubrik{font-size:clamp(18px,2.2vw,24px);margin:0 0 20px;}
-.kotten{width:84px;height:92px;display:block;margin:0 auto 4px;}
+.kotten{width:72px;height:72px;display:block;margin:0 auto 4px;}
 .play{min-height:64px;min-width:180px;font-size:24px;font-weight:700;border:none;border-radius:16px;
   background:var(--accent);color:#fff;cursor:pointer;padding:0 32px;}
 .slutstjarnor{font-size:26px;font-weight:700;color:#8a6414;}
@@ -55,7 +55,7 @@ h2{font-size:clamp(24px,4vw,36px);margin:0 0 8px;color:var(--mork);}
   .kort{min-height:60px;font-size:clamp(15px,1.7vw,19px);}
   .fragrad{margin:2px 0;}
   #spela{padding-top:2px;}
-  .kotten{width:64px;height:70px;}
+  .kotten{width:60px;height:60px;}
 }
 @media (max-width:620px){
   /* HUD:n är en egen rad bredvid Kottens hörn; spelet börjar under hörnet och får hela bredden */
